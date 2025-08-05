@@ -1,16 +1,24 @@
-# my_app
+# 💙 My Flutter App
 
-A new Flutter project.
+A beautifully crafted Flutter application built with modern UI and Firebase integration. This project serves as a foundation for building real-world mobile apps with rich features including:
 
-## Getting Started
+- Firebase Authentication 🔐  
+- Firestore Database 💾  
+- Google Maps Integration 🗺️  
+- YouTube API Video Tutorials 📺  
+- AI Chatbot using OpenRouter 🤖  
+- BMI Calculator ⚖️  
+- Membership and Consultancy Features 🧠  
+- Secure API Key Handling 🔐  
 
-This project is a starting point for a Flutter application.
+---
 
-A few resources to get you started if this is your first Flutter project:
+## 🚀 Features
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- 🔐 **User Authentication** using Firebase
+- 📍 **Google Maps** with route directions and nearby places
+- 🎥 **YouTube API** integration for health tutorials
+- 🤖 **AI Chatbot** (OpenRouter API + Hive chat history)
+- 🧠 **Health Consultancy & BMI calculator**
+- 🔒 **Sensitive key security** via `.gitignore`
+- 🖼️ Attractive UI with custom animations and navigation
